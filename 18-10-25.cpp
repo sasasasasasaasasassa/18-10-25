@@ -134,7 +134,6 @@ public:
 		return *this;
 	}
 	
-	// Оператор декремента (постфиксный)
 	MyVector operator--(int)
 	{
 		MyVector temp(*this);
