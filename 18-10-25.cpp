@@ -14,7 +14,6 @@ public:
 		arr = new int[size] {0};
 	}
 	
-	// Конструктор копирования
 	MyVector(const MyVector& other)
 	{
 		size = other.size;
@@ -25,7 +24,6 @@ public:
 		}
 	}
 	
-	// Оператор присваивания
 	MyVector& operator=(const MyVector& other)
 	{
 		if (this != &other)
@@ -74,7 +72,6 @@ public:
 		return arr[index];
 	}
 	
-	// Оператор вызова функции
 	void operator() ()
 	{
 		for (int i = 0; i < size; i++)
@@ -111,7 +108,6 @@ public:
 		cout << endl;
 	}
 	
-	// Оператор сложения (число + вектор)
 	friend MyVector operator+(int value, const MyVector& vec)
 	{
 		MyVector result(vec.size);
@@ -122,7 +118,6 @@ public:
 		return result;
 	}
 	
-	// Оператор декремента (префиксный) -- удаление первого элемента
 	MyVector& operator--()
 	{
 		if (size > 0)
